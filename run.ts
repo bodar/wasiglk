@@ -232,7 +232,7 @@ export async function publish(dryRun: string = "") {
     const isDryRun = dryRun === "--dry-run" || dryRun === "dry-run";
     const dryRunFlag = isDryRun ? ["--dry-run"] : [];
     try {
-        await $`bunx jsr publish --allow-dirty --verbose ${dryRunFlag}`;
+        await $`bunx jsr publish --allow-dirty ${dryRunFlag}`;
     } finally {
         await cleanupAfterPublish(modifications);
     }
