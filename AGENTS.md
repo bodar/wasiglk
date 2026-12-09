@@ -36,7 +36,7 @@
 ## Documentation
 
 - **Research and plan markdown lives in `docs/`** — not the repo root. (Only
-  `README.md` and `CLAUDE.md` stay at the root; vendored/submodule/package
+  `README.md` and `AGENTS.md` stay at the root; vendored/submodule/package
   READMEs stay where they are.)
 - **Filename**: `YYYY-MM-DD-slug-<type>.md`, date-prefixed, kebab-case, where
   `<type>` is `plan` or `research` (e.g. `2026-07-09-graphics-and-blorb-handling-plan.md`).
